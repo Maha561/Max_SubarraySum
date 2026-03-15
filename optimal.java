@@ -14,7 +14,7 @@ public class optimal {
 
         for(int i = 0;i<n;i++){
 
-            sum = sum+ arr[k];
+            sum = sum+ arr[i];
 
             if(sum>Max){
 
